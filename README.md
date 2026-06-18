@@ -96,7 +96,6 @@ Estadistica-Inferencial-AB-Test/
 │   │     · Resumen                 #   · dashboard ejecutivo del experimento
 │   └── capturas/
 │       └── resumen.png             # Imagen resumen del experimento (usada en este README)
-├── post_linkedin.md                # Borrador de publicación para LinkedIn
 ├── README.md
 └── LICENSE
 ```
